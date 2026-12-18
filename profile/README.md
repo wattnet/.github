@@ -18,7 +18,7 @@
 
 </div>
 
-### An open-source service for tracking the environmental footprint of electricity across Europe.
+### A service for tracking the environmental footprint of electricity across Europe.
 
 Explore the environmental footprint of electricity, powered by open data. Access **real‑time**, **historical**, and **forecasted** indicators on the **carbon** and **water** impact of electricity consumption across Europe.
 
